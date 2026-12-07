@@ -33,7 +33,7 @@
         "systeminformation": "^5.33.5",
         "table": "^6.8.1",
         "viem": "^2.56.0",
-        "ws": "^8.21.3"
+        "ws": "^8.23.0"
     },
     "devDependencies": {
         "@types/chai": "^5.2.3",
